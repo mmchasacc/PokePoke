@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    background-color: orange;
+}
+
+
+#pokemon-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 20px;
+    
+    
+}
+
+.pokemon-card {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    border: solid 2px;
+    border-radius: 10px;
+
+    box-shadow: 2px 3px 0;
+    padding: 10px
+}
+
+.pokemon-card img {
+    width: 90%;
+    background-color: rgb(255, 180, 60);
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgb(255, 197, 90);
+}
+
+
+
+.pokemon-card h3 {
+    margin-bottom: 0;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 900px;
+    border: solid 2px black;
+    color: black;
+    padding: 5px;
+    border-radius: 5px;
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.pokemon-card h3::after {
+    content: "";
+    position: absolute;
+    background-color: red;
+    width: 90%;
+    height: 10%;
+    background: linear-gradient(to left, rgb(243, 84, 10), rgb(255, 174, 0));
+    
+
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+p {
+    border: solid 2px black;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 5px;
+    font-size: 30px;
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 30px;
+    margin-top: 10px;
+    padding: 3px;
+}
+
+
+@media screen and (min-width: 450px) {
+    #pokemon-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 10px;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .pokemon-card img {
+        width: 150px;
+    }
+}
